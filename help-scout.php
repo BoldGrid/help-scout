@@ -3,7 +3,7 @@
  * Help Scout Plugin File.
  *
  * @package Help_Scout
- * @version 6.5.7
+ * @version 6.5.8
  */
 
 /*
@@ -11,7 +11,7 @@
  * Plugin URI: https://wphelpscout.com
  * Description: Allows for Help Scout conversations to be easily created on your site, with full beacon support. If you're wanting to display conversations on your site checkout <a href="https://wphelpscout.com/?utm_medium=link&utm_campaign=hsfree&utm_source=wordpress.org">Help Scout Desk</a>.
  * Author:      Sprout Apps
- * Version:      6.5.7
+ * Version:      6.5.8
  * Author:       BoldGrid
  * Author URI:   https://www.boldgrid.com/
  * License:      GPL v2 or later
@@ -24,6 +24,12 @@
  * SI directory
  */
 define( 'HSD_PATH', WP_PLUGIN_DIR . '/' . basename( dirname( __FILE__ ) ) );
+
+
+if ( ! defined( 'HSD_EOL_NOTICE' ) ) {
+	define( 'HSD_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/includes/class-hs-eol-notice.php';
+}
 /**
  * Plugin File
  */

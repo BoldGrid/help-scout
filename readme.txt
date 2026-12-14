@@ -3,14 +3,16 @@ Contributors: helpscout, sproutapps, dancameron, elanasparkle, avonville1, james
 Tags: support, documentation, helpdesk, contact form help desk
 Requires at least: 4.5
 Tested up to: 7.1
-Stable tag: 6.5.7
+Stable tag: 6.5.8
 Release 6.5.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Add a contact form to your website, or embed Help Scout Beacon for instant answers from your knowledge base.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+Help Scout for WordPress will no longer receive updates, security patches, or new development. Existing forms, Beacon embeds, and customer portals may continue to function, but compatibility with newer versions of WordPress may degrade over time. Most of the plugin may continue to function, but anything that relies on our servers will not continue to work. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+
 
 = Help Scout for WordPress =
 
@@ -51,9 +53,16 @@ Beacon is included on all Free plans, so you can embed your Beacon using this pl
 
 == Upgrade Notice ==
 
+= 6.5.8 =
+This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
+= 1.0 =
 First Release
 
 == Changelog ==
+
+= 6.5.8 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 6.5.7 =
 * **Fix:** Vulnerability fix [#25](https://github.com/BoldGrid/help-scout/issues/25)
