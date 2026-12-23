@@ -10,7 +10,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
-Help Scout for WordPress will no longer receive updates, security patches, or new development. Existing forms, Beacon embeds, and customer portals may continue to function, but compatibility with newer versions of WordPress may degrade over time. Most of the plugin may continue to function, but anything that relies on our servers will not continue to work. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+Thank you for using Help Scout for WordPress / Help Scout Desk. We are glad we could help you support customers from WordPress over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. Existing forms, Beacon embeds, and customer portals may continue to function for now, but compatibility with newer versions of WordPress may degrade over time. Most of the plugin may continue to function, but anything that relies on our servers will not. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to move customer support to Help Scout directly or to another helpdesk integration.
 
 
 = Help Scout for WordPress =
@@ -53,7 +53,7 @@ Beacon is included on all Free plans, so you can embed your Beacon using this pl
 == Upgrade Notice ==
 
 = 6.5.8 =
-This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+Thank you for using Help Scout for WordPress / Help Scout Desk. We are glad we could help you support customers from WordPress over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. Existing forms, Beacon embeds, and customer portals may continue to function for now, but compatibility with newer versions of WordPress may degrade over time. Most of the plugin may continue to function, but anything that relies on our servers will not. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to move customer support to Help Scout directly or to another helpdesk integration.
 
 = 1.0 =
 First Release
